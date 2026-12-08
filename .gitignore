@@ -1,0 +1,23 @@
+# data never goes in this repo
+data/
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.prj
+*.csv
+*.parquet
+
+# credentials
+.env
+*service-account*.json
+credentials*.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# demo output
+examples/output/

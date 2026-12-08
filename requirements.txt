@@ -1,0 +1,5 @@
+geopandas>=0.14
+shapely>=2.0
+pandas>=2.0
+requests>=2.31
+matplotlib>=3.8   # only needed for the demo plot
